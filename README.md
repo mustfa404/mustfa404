@@ -1,16 +1,22 @@
-## Hi there 👋
+<h2>
+  Holaaaa
+  <img src="https://cdn.simpleicons.org/linux/00FF41" width="30px" height="30px" />
+</h2>
 
-<!--
-**mustfa404/mustfa404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://github.com/hulxv/hulxv/raw/main/assets/alone.gif" alt="Banner" width="550" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=750&lines=I'm+Moustafa+Mahmoud;Software+Engineer+%26+Data+Scientist;Data+Data+Data+Gimme+this+Fucken+data."
+    alt="Typing SVG"
+  />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=mustfa404&label=visitors&color=00ff41&style=flat"
+    alt="visitors"
+  />
+</p>
